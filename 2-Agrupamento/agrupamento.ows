@@ -10,8 +10,8 @@
 		<node id="6" name="Select Columns" qualified_name="Orange.widgets.data.owselectcolumns.OWSelectAttributes" project_name="Orange3" version="" title="Select Columns" position="(831.0, 46.0)" />
 		<node id="7" name="MDS" qualified_name="Orange.widgets.unsupervised.owmds.OWMDS" project_name="Orange3" version="" title="MDS" position="(946.0, 44.0)" />
 		<node id="8" name="Select Columns" qualified_name="Orange.widgets.data.owselectcolumns.OWSelectAttributes" project_name="Orange3" version="" title="Select Columns" position="(594.0, 405.0)" />
-		<node id="9" name="k-Means" qualified_name="Orange.widgets.unsupervised.owkmeans.OWKMeans" project_name="Orange3" version="" title="k-Means" position="(747.0000000000001, 232.18181818181822)" />
-		<node id="10" name="MDS" qualified_name="Orange.widgets.unsupervised.owmds.OWMDS" project_name="Orange3" version="" title="MDS" position="(860.0, 166.0)" />
+		<node id="9" name="k-Means" qualified_name="Orange.widgets.unsupervised.owkmeans.OWKMeans" project_name="Orange3" version="" title="k-Means" position="(747.0, 233.18181818181824)" />
+		<node id="10" name="MDS" qualified_name="Orange.widgets.unsupervised.owmds.OWMDS" project_name="Orange3" version="" title="MDS" position="(861.0, 166.0)" />
 		<node id="11" name="Line Plot" qualified_name="Orange.widgets.visualize.owlineplot.OWLinePlot" project_name="Orange3" version="" title="Line Plot" position="(1000.0, 165.0)" />
 		<node id="12" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="Data Table" position="(868.0, 291.0)" />
 		<node id="13" name="Box Plot" qualified_name="Orange.widgets.visualize.owboxplot.OWBoxPlot" project_name="Orange3" version="" title="Box Plot" position="(1101.0, 285.0)" />
@@ -54,11 +54,11 @@
 	<annotations />
 	<thumbnail />
 	<node_properties>
-		<properties node_id="0" format="literal">{'_session_items': [], '_session_items_v2': [({'type': 'AbsPath', 'path': 'C:/Users/Flavio/Desktop/Faculdade/ativMario/Projeto Lesoes/Databases-2/Database_filtrado.csv'}, {'encoding': 'utf-8', 'delimiter': ',', 'quotechar': '"', 'doublequote': True, 'skipinitialspace': True, 'quoting': 0, 'columntypes': [{'start': 0, 'stop': 16, 'value': 'Auto'}], 'rowspec': [{'start': 0, 'stop': 1, 'value': 'Header'}], 'decimal_separator': '.', 'group_separator': ''}), ({'type': 'VarPath', 'name': 'basedir', 'relpath': 'student-mat_prepro_status_conceito.csv'}, {'encoding': 'utf-8', 'delimiter': ',', 'quotechar': '"', 'doublequote': True, 'skipinitialspace': True, 'quoting': 0, 'columntypes': [{'start': 0, 'stop': 35, 'value': 'Auto'}], 'rowspec': [{'start': 0, 'stop': 1, 'value': 'Header'}], 'decimal_separator': '.', 'group_separator': ''})], 'compatibility_mode': False, 'controlAreaVisible': True, 'dialog_state': {'directory': 'C:/Users/Flavio/Desktop/Faculdade/ativMario/Projeto Lesoes/Databases-2', 'filter': 'Text - comma separated (*.csv, *)'}, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x035\x00\x00\x01r\x00\x00\x04M\x00\x00\x02\xc8\x00\x00\x036\x00\x00\x01\x91\x00\x00\x04L\x00\x00\x02\xc7\x00\x00\x00\x00\x00\x00\x00\x00\x07\x80\x00\x00\x036\x00\x00\x01\x91\x00\x00\x04L\x00\x00\x02\xc7', '__version__': 3}</properties>
+		<properties node_id="0" format="literal">{'_session_items': [], '_session_items_v2': [({'type': 'AbsPath', 'path': 'C:/Users/Flavio/Desktop/Linguagens/PROJETOS/Projeto Lesoes/Databases-2/Database_filtrado.csv'}, {'encoding': 'utf-8', 'delimiter': ',', 'quotechar': '"', 'doublequote': True, 'skipinitialspace': True, 'quoting': 0, 'columntypes': [{'start': 0, 'stop': 16, 'value': 'Auto'}], 'rowspec': [{'start': 0, 'stop': 1, 'value': 'Header'}], 'decimal_separator': '.', 'group_separator': ''}), ({'type': 'VarPath', 'name': 'basedir', 'relpath': 'student-mat_prepro_status_conceito.csv'}, {'encoding': 'utf-8', 'delimiter': ',', 'quotechar': '"', 'doublequote': True, 'skipinitialspace': True, 'quoting': 0, 'columntypes': [{'start': 0, 'stop': 35, 'value': 'Auto'}], 'rowspec': [{'start': 0, 'stop': 1, 'value': 'Header'}], 'decimal_separator': '.', 'group_separator': ''})], 'compatibility_mode': False, 'controlAreaVisible': True, 'dialog_state': {'directory': 'C:/Users/Flavio/Desktop/Linguagens/PROJETOS/Projeto Lesoes/Databases-2', 'filter': 'Text - comma separated (*.csv, *)'}, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x035\x00\x00\x01r\x00\x00\x04M\x00\x00\x02\xdd\x00\x00\x036\x00\x00\x01\x91\x00\x00\x04L\x00\x00\x02\xdc\x00\x00\x00\x00\x00\x00\x00\x00\x07\x80\x00\x00\x036\x00\x00\x01\x91\x00\x00\x04L\x00\x00\x02\xdc', '__version__': 3}</properties>
 		<properties node_id="1" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x03\x1f\x00\x00\x02/\x00\x00\x00\x00\x00\x00\x00 \x00\x00\x02\x7f\x00\x00\x01\xff\x00\x00\x00\x00\x02\x00\x00\x00\x03 \x00\x00\x00\x00\x00\x00\x00 \x00\x00\x03\x1f\x00\x00\x02/', 'select_rows': True, 'show_attribute_labels': True, 'show_distributions': False, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
-		<properties node_id="2" format="literal">{'autosend': True, 'cont_var_hints': {'': 0, 'Impact_gd': 99}, 'controlAreaVisible': True, 'disc_var_hints': {'': 2, 'Fase_temporada': 9, 'Match1_before_injury_Result': 9, 'Injury_category': 9, 'posicao': 9, 'Match2_before_injury_Result': 9, 'Match3_before_injury_Result': 9, 'Match3_missed_match_Result': 9, 'Match1_missed_match_Result': 9, 'Match2_missed_match_Result': 9}, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00\xc7\x00\x00\x01\x14\x00\x00\x03H\x00\x00\x03Q\x00\x00\x00\xc8\x00\x00\x013\x00\x00\x03G\x00\x00\x03P\x00\x00\x00\x00\x00\x00\x00\x00\x07\x80\x00\x00\x00\xc8\x00\x00\x013\x00\x00\x03G\x00\x00\x03P', '__version__': 3}</properties>
+		<properties node_id="2" format="literal">{'autosend': True, 'cont_var_hints': {'': 0, 'Impact_gd': 4, 'Duracao_lesao': 4, 'Age': 4, 'FIFA rating': 4, 'Match1_before_injury_Player_rating': 4, 'Match2_before_injury_Player_rating': 4, 'Match3_before_injury_Player_rating': 4}, 'controlAreaVisible': True, 'disc_var_hints': {'': 2, 'Fase_temporada': 9, 'Match1_before_injury_Result': 9, 'Injury_category': 9, 'posicao': 9, 'Match2_before_injury_Result': 9, 'Match3_before_injury_Result': 9, 'Match3_missed_match_Result': 9, 'Match1_missed_match_Result': 9, 'Match2_missed_match_Result': 9}, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00\xc7\x00\x00\x01\x14\x00\x00\x03H\x00\x00\x03Q\x00\x00\x00\xc8\x00\x00\x013\x00\x00\x03G\x00\x00\x03P\x00\x00\x00\x00\x00\x00\x00\x00\x07\x80\x00\x00\x00\xc8\x00\x00\x013\x00\x00\x03G\x00\x00\x03P', '__version__': 3}</properties>
 		<properties node_id="3" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': False, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x03\x1f\x00\x00\x02/\x00\x00\x00\x00\x00\x00\x00 \x00\x00\x02\x7f\x00\x00\x01\xff\x00\x00\x00\x00\x02\x00\x00\x00\x03 \x00\x00\x00\x00\x00\x00\x00 \x00\x00\x03\x1f\x00\x00\x02/', 'select_rows': True, 'show_attribute_labels': True, 'show_distributions': False, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
-		<properties node_id="4" format="literal">{'auto_commit': True, 'controlAreaVisible': True, 'k': 3, 'k_from': 2, 'k_to': 8, 'max_iterations': 300, 'n_init': 10, 'normalize': False, 'optimize_k': 1, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02\xd3\x00\x00\x01z\x00\x00\x04\x99\x00\x00\x02\xbf\x00\x00\x02\xd4\x00\x00\x01\x99\x00\x00\x04\x98\x00\x00\x02\xbe\x00\x00\x00\x00\x00\x00\x00\x00\x07\x80\x00\x00\x02\xd4\x00\x00\x01\x99\x00\x00\x04\x98\x00\x00\x02\xbe', 'selection': 0, 'smart_init': 0, '__version__': 2}</properties>
+		<properties node_id="4" format="literal">{'auto_commit': True, 'controlAreaVisible': True, 'k': 3, 'k_from': 2, 'k_to': 8, 'max_iterations': 300, 'n_init': 10, 'normalize': False, 'optimize_k': 1, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02\xd3\x00\x00\x01z\x00\x00\x04\x99\x00\x00\x02\xd4\x00\x00\x02\xd4\x00\x00\x01\x99\x00\x00\x04\x98\x00\x00\x02\xd3\x00\x00\x00\x00\x00\x00\x00\x00\x07\x80\x00\x00\x02\xd4\x00\x00\x01\x99\x00\x00\x04\x98\x00\x00\x02\xd3', 'selection': 1, 'smart_init': 0, '__version__': 2}</properties>
 		<properties node_id="5" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\xff\xff\xff\xff\xff\xff\xff\xf8\x00\x00\x07\x80\x00\x00\x04\x1a\x00\x00\x02\x81\x00\x00\x01&lt;\x00\x00\x05\x00\x00\x00\x03\x1b\x00\x00\x00\x00\x02\x00\x00\x00\x07\x80\x00\x00\x00\x00\x00\x00\x00\x17\x00\x00\x07\x7f\x00\x00\x04\x19', 'select_rows': True, 'show_attribute_labels': True, 'show_distributions': False, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
 		<properties node_id="6" format="pickle">gASVRiYAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNpZ25v
 cmVfbmV3X2ZlYXR1cmVzlImME3NhdmVkV2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAAAAAAAAAAAA
@@ -510,26 +510,27 @@ SwKMBmZhbHRhc5RLAowGbm90YV8xlEsCjAZub3RhXzKUSwKMCm5vdGFfZmluYWyUSwKMEW5vdGFf
 ZmluYWxfc3RhdHVzlEsBjBNub3RhX2ZpbmFsX2NvbmNlaXRvlEsBdWhYfZR1YmV1Lg==
 </properties>
 		<properties node_id="9" format="literal">{'auto_commit': True, 'controlAreaVisible': True, 'k': 5, 'k_from': 2, 'k_to': 10, 'max_iterations': 300, 'n_init': 10, 'normalize': False, 'optimize_k': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02i\x00\x00\x01\x8a\x00\x00\x04/\x00\x00\x02\xe4\x00\x00\x02j\x00\x00\x01\xa9\x00\x00\x04.\x00\x00\x02\xe3\x00\x00\x00\x00\x00\x00\x00\x00\x07\x80\x00\x00\x02j\x00\x00\x01\xa9\x00\x00\x04.\x00\x00\x02\xe3', 'selection': 0, 'smart_init': 0, '__version__': 2}</properties>
-		<properties node_id="10" format="pickle">gASVNRAAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjA5pbml0
+		<properties node_id="10" format="pickle">gASVbhAAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjA5pbml0
 aWFsaXphdGlvbpRLAIwIbWF4X2l0ZXKUTSwBjAxyZWZyZXNoX3JhdGWUSwSME3NhdmVkV2lkZ2V0
-R2VvbWV0cnmUQ0IB2dDLAAMAAP/////////4AAAHgAAABBoAAAEnAAAAIAAAAx8AAAIvAAAAAAIA
+R2VvbWV0cnmUQ0IB2dDLAAMAAP/////////4AAAHgAAABBoAAAAAAAAAFwAAB38AAAQZAAAAAAIA
 AAAHgAAAAAAAAAAXAAAHfwAABBmUjAlzZWxlY3Rpb26UTowPdmlzdWFsX3NldHRpbmdzlH2UjAVn
 cmFwaJR9lCiMC2FscGhhX3ZhbHVllEv/jA1jbGFzc19kZW5zaXR5lImMD2Nvbm5lY3RlZF9wYWly
 c5RLAIwLaml0dGVyX3NpemWUSwCME2xhYmVsX29ubHlfc2VsZWN0ZWSUiIwLcG9pbnRfd2lkdGiU
 SxSMCXNob3dfZ3JpZJSJjAtzaG93X2xlZ2VuZJSIdYwLX192ZXJzaW9uX1+USwOMEGNvbnRleHRf
 c2V0dGluZ3OUXZQojBVvcmFuZ2V3aWRnZXQuc2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2
-YWx1ZXOUfZQojAphdHRyX2NvbG9ylIwKU2lsaG91ZXR0ZZRLZoaUjAphdHRyX2xhYmVslE5K/v//
-/4aUjAphdHRyX3NoYXBllE5K/v///4aUjAlhdHRyX3NpemWUTkr+////hpRoC32UaBVLA3WMCmF0
-dHJpYnV0ZXOUfZQojA1EdXJhY2FvX2xlc2FvlEsCjANBZ2WUSwKMDkZhc2VfdGVtcG9yYWRhlEsB
-jBtNYXRjaDFfYmVmb3JlX2luanVyeV9SZXN1bHSUSwGMD0luanVyeV9jYXRlZ29yeZRLAYwHcG9z
-aWNhb5RLAYwLRklGQSByYXRpbmeUSwKMIk1hdGNoMV9iZWZvcmVfaW5qdXJ5X1BsYXllcl9yYXRp
-bmeUSwKMIk1hdGNoMl9iZWZvcmVfaW5qdXJ5X1BsYXllcl9yYXRpbmeUSwKMIk1hdGNoM19iZWZv
-cmVfaW5qdXJ5X1BsYXllcl9yYXRpbmeUSwKMG01hdGNoMl9iZWZvcmVfaW5qdXJ5X1Jlc3VsdJRL
-AYwbTWF0Y2gzX2JlZm9yZV9pbmp1cnlfUmVzdWx0lEsBjBpNYXRjaDNfbWlzc2VkX21hdGNoX1Jl
-c3VsdJRLAYwaTWF0Y2gxX21pc3NlZF9tYXRjaF9SZXN1bHSUSwGMGk1hdGNoMl9taXNzZWRfbWF0
-Y2hfUmVzdWx0lEsBjAlJbXBhY3RfZ2SUSwJ1jAVtZXRhc5R9lCiMB0NsdXN0ZXKUSwGMClNpbGhv
-dWV0dGWUSwJ1dWJoGimBlH2UKGgdfZQoaB9oIEtmhpRoIk5K/v///4aUaCROSv7///+GlGgmTkr+
-////hpRoC32UaBVLA3VoKX2UKIwiTWF0Y2gxX21pc3NlZF9tYXRjaF9SZXN1bHQ9VklUT1JJQZRL
+YWx1ZXOUfZQojAphdHRyX2NvbG9ylIwHQ2x1c3RlcpRLZYaUjAphdHRyX2xhYmVslE5K/v///4aU
+jAphdHRyX3NoYXBllE5K/v///4aUjAlhdHRyX3NpemWUTkr+////hpRoC32UaBVLA3WMCmF0dHJp
+YnV0ZXOUfZQojA1EdXJhY2FvX2xlc2FvlEsCjANBZ2WUSwKMDkZhc2VfdGVtcG9yYWRhlEsBjBtN
+YXRjaDFfYmVmb3JlX2luanVyeV9SZXN1bHSUSwGMD0luanVyeV9jYXRlZ29yeZRLAYwHcG9zaWNh
+b5RLAYwLRklGQSByYXRpbmeUSwKMIk1hdGNoMV9iZWZvcmVfaW5qdXJ5X1BsYXllcl9yYXRpbmeU
+SwKMIk1hdGNoMl9iZWZvcmVfaW5qdXJ5X1BsYXllcl9yYXRpbmeUSwKMIk1hdGNoM19iZWZvcmVf
+aW5qdXJ5X1BsYXllcl9yYXRpbmeUSwKMG01hdGNoMl9iZWZvcmVfaW5qdXJ5X1Jlc3VsdJRLAYwb
+TWF0Y2gzX2JlZm9yZV9pbmp1cnlfUmVzdWx0lEsBjBpNYXRjaDNfbWlzc2VkX21hdGNoX1Jlc3Vs
+dJRLAYwaTWF0Y2gxX21pc3NlZF9tYXRjaF9SZXN1bHSUSwGMGk1hdGNoMl9taXNzZWRfbWF0Y2hf
+UmVzdWx0lEsBjAlJbXBhY3RfZ2SUSwJ1jAVtZXRhc5R9lCiMB0NsdXN0ZXKUSwGMClNpbGhvdWV0
+dGWUSwJ1dWJoGimBlH2UKGgdfZQojAphdHRyX2NvbG9ylIwKU2lsaG91ZXR0ZZRLZoaUjAphdHRy
+X2xhYmVslE5K/v///4aUjAphdHRyX3NoYXBllE5K/v///4aUjAlhdHRyX3NpemWUTkr+////hpSM
+BWdyYXBolH2UaBVLA3VoKX2UKIwiTWF0Y2gxX21pc3NlZF9tYXRjaF9SZXN1bHQ9VklUT1JJQZRL
 AowiTWF0Y2gyX21pc3NlZF9tYXRjaF9SZXN1bHQ9VklUT1JJQZRLAowiTWF0Y2gzX21pc3NlZF9t
 YXRjaF9SZXN1bHQ9VklUT1JJQZRLAowjTWF0Y2gzX2JlZm9yZV9pbmp1cnlfUmVzdWx0PURFUlJP
 VEGUSwKMI01hdGNoMl9iZWZvcmVfaW5qdXJ5X1Jlc3VsdD1ERVJST1RBlEsCjCNNYXRjaDFfYmVm
@@ -556,7 +557,7 @@ lEsCjCFNYXRjaDNfbWlzc2VkX21hdGNoX1Jlc3VsdD1FTVBBVEWUSwKMIU1hdGNoMV9taXNzZWRf
 bWF0Y2hfUmVzdWx0PUVNUEFURZRLAowiTWF0Y2gzX2JlZm9yZV9pbmp1cnlfUmVzdWx0PUVNUEFU
 RZRLAowhTWF0Y2gyX21pc3NlZF9tYXRjaF9SZXN1bHQ9RU1QQVRFlEsCjBVGYXNlX3RlbXBvcmFk
 YT1JbmljaW+USwKMEkZhc2VfdGVtcG9yYWRhPUZpbZRLAowTRmFzZV90ZW1wb3JhZGE9TWVpb5RL
-AowJSW1wYWN0X2dklEsCdWg7fZQojAdDbHVzdGVylEsBaCBLAnV1YmgaKYGUfZQoaB19lCiMCmF0
+AowJSW1wYWN0X2dklEsCdWg7fZQojAdDbHVzdGVylEsBaENLAnV1YmgaKYGUfZQoaB19lCiMCmF0
 dHJfY29sb3KUaD1LZYaUjAphdHRyX2xhYmVslE5K/v///4aUjAphdHRyX3NoYXBllE5K/v///4aU
 jAlhdHRyX3NpemWUTkr+////hpSMBWdyYXBolH2UaBVLA3VoKX2UKGgrSwJoLEsCjBVGYXNlX3Rl
 bXBvcmFkYT1JbmljaW+USwKME0Zhc2VfdGVtcG9yYWRhPU1laW+USwKMIk1hdGNoMV9iZWZvcmVf
@@ -578,7 +579,7 @@ RU1QQVRFlEsCjCJNYXRjaDNfbWlzc2VkX21hdGNoX1Jlc3VsdD1WSVRPUklBlEsCjCFNYXRjaDFf
 bWlzc2VkX21hdGNoX1Jlc3VsdD1FTVBBVEWUSwKMIk1hdGNoMV9taXNzZWRfbWF0Y2hfUmVzdWx0
 PVZJVE9SSUGUSwKMIU1hdGNoMl9taXNzZWRfbWF0Y2hfUmVzdWx0PUVNUEFURZRLAowiTWF0Y2gy
 X21pc3NlZF9tYXRjaF9SZXN1bHQ9VklUT1JJQZRLAmg6SwJ1aDt9lChoPUsBaD5LAnV1YmgaKYGU
-fZQoaB19lChofWg9S2WGlGh/Tkr+////hpRogU5K/v///4aUaINOSv7///+GlGiFfZRoFUsDdWgp
+fZQoaB19lChog2g9S2WGlGiFTkr+////hpRoh05K/v///4aUaIlOSv7///+GlGiLfZRoFUsDdWgp
 fZQojAx0ZW1wb19lc3R1ZG+USwKMC3RlbXBvX2xpdnJllEsCjBRhdWxhc19wYXJ0aWN1bGFyZXM9
 U5RLAowIY3JlY2hlPVOUSwKMHmF0aXZpZGFkZXNfZXh0cmFjdXJyaWN1bGFyZXM9U5RLAowRZW5z
 aW5vX3N1cGVyaW9yPVOUSwKMBmZhbHRhc5RLAnVoO32UKIwTbm90YV9maW5hbF9jb25jZWl0b5RL
@@ -1021,7 +1022,7 @@ Ml9taXNzZWRfbWF0Y2hfUmVzdWx0lEsBhpRoFUsOhpSMCUltcGFjdF9nZJRLAoaUjAVjbGFzc5RL
 AIaUdUr+////hpRoB0sBdYwKYXR0cmlidXRlc5R9lChoQUsCaBNLAmgXSwJoGksBaB1LAWggSwFo
 I0sBaCZLAmgpSwJoLEsCaC9LAmgySwFoNUsBaDtLAWg+SwFoOEsBdYwFbWV0YXOUfZR1YmF1Lg==
 </properties>
-		<properties node_id="21" format="literal">{'auto_commit': True, 'controlAreaVisible': True, 'k': 5, 'k_from': 2, 'k_to': 10, 'max_iterations': 300, 'n_init': 10, 'normalize': False, 'optimize_k': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\te\x00\x00\x01\x11\x00\x00\x0b+\x00\x00\x02k\x00\x00\tf\x00\x00\x010\x00\x00\x0b*\x00\x00\x02j\x00\x00\x00\x01\x00\x00\x00\x00\x07\x80\x00\x00\tf\x00\x00\x010\x00\x00\x0b*\x00\x00\x02j', 'selection': 0, 'smart_init': 0, '__version__': 2}</properties>
+		<properties node_id="21" format="literal">{'auto_commit': True, 'controlAreaVisible': True, 'k': 5, 'k_from': 2, 'k_to': 10, 'max_iterations': 300, 'n_init': 10, 'normalize': False, 'optimize_k': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\te\x00\x00\x01\x11\x00\x00\x0b+\x00\x00\x02k\x00\x00\tf\x00\x00\x010\x00\x00\x0b*\x00\x00\x02j\x00\x00\x00\x01\x00\x00\x00\x00\x07\x80\x00\x00\tf\x00\x00\x010\x00\x00\x0b*\x00\x00\x02j', 'selection': 1, 'smart_init': 0, '__version__': 2}</properties>
 		<properties node_id="22" format="pickle">gASVhgMAAAAAAAB9lCiMCmF1dG9fYXBwbHmUiIwSY29udHJvbEFyZWFWaXNpYmxllIiMEGN1bXVs
 YXRpdmVfZGlzdHKUiYwTZml0dGVkX2Rpc3RyaWJ1dGlvbpRLAIwJaGlkZV9iYXJzlImMDWtkZV9z
 bW9vdGhpbmeUSwqME3NhdmVkV2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAP/////////4AAAHgAAA
